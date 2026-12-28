@@ -93,6 +93,23 @@
 #define ID_LANG_KOTLIN      40225
 #define ID_LANG_PERL        40226
 #define ID_LANG_MAKEFILE    40227
+#define ID_LANG_DOCKERFILE  40228
+#define ID_LANG_BATCH       40229
+#define ID_LANG_VB          40230
+#define ID_LANG_PASCAL      40231
+#define ID_LANG_FORTRAN     40232
+#define ID_LANG_ADA         40233
+#define ID_LANG_HASKELL     40234
+#define ID_LANG_ERLANG      40235
+#define ID_LANG_ELIXIR      40236
+#define ID_LANG_CLOJURE     40237
+#define ID_LANG_SCALA       40238
+#define ID_LANG_GROOVY      40239
+#define ID_LANG_JULIA       40240
+#define ID_LANG_MATLAB      40241
+#define ID_LANG_LATEX       40242
+#define ID_LANG_ASSEMBLY    40243
+#define ID_LANG_COBOL       40244
 
 /* Recent files */
 #define ID_RECENT_FIRST     40100

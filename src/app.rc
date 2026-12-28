@@ -83,6 +83,23 @@ BEGIN
             MENUITEM "&Kotlin", ID_LANG_KOTLIN
             MENUITEM "Pe&rl", ID_LANG_PERL
             MENUITEM "&Makefile", ID_LANG_MAKEFILE
+            MENUITEM "Docker&file", ID_LANG_DOCKERFILE
+            MENUITEM "&Batch", ID_LANG_BATCH
+            MENUITEM "&VB", ID_LANG_VB
+            MENUITEM "&Pascal", ID_LANG_PASCAL
+            MENUITEM "F&ortran", ID_LANG_FORTRAN
+            MENUITEM "&Ada", ID_LANG_ADA
+            MENUITEM "&Haskell", ID_LANG_HASKELL
+            MENUITEM "&Erlang", ID_LANG_ERLANG
+            MENUITEM "E&lixir", ID_LANG_ELIXIR
+            MENUITEM "C&lojure", ID_LANG_CLOJURE
+            MENUITEM "S&cala", ID_LANG_SCALA
+            MENUITEM "&Groovy", ID_LANG_GROOVY
+            MENUITEM "&Julia", ID_LANG_JULIA
+            MENUITEM "MAT&LAB", ID_LANG_MATLAB
+            MENUITEM "LaTe&X", ID_LANG_LATEX
+            MENUITEM "&Assembly", ID_LANG_ASSEMBLY
+            MENUITEM "CO&BOL", ID_LANG_COBOL
         END
         MENUITEM SEPARATOR
         MENUITEM "&Próxima aba\tCtrl+Tab", ID_VIEW_NEXT_TAB
