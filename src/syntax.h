@@ -1,0 +1,35 @@
+#ifndef CODIN_SYNTAX_H
+#define CODIN_SYNTAX_H
+
+#include <windows.h>
+
+typedef enum {
+    LANG_PLAIN = 0,
+    LANG_C,
+    LANG_CPP,
+    LANG_CS,
+    LANG_JAVA,
+    LANG_D,
+    LANG_JS,
+    LANG_GO,
+    LANG_RUST,
+    LANG_PYTHON,
+    LANG_JSON,
+    LANG_XML,
+    LANG_LUA,
+    LANG_INI,
+    LANG_BASH,
+    LANG_COUNT
+} LangId;
+
+/* "Automatic" syntax: choose the language from the file extension. */
+#define LANG_AUTO ((LangId)-1)
+
+LangId SyntaxLangForPath(const wchar_t *path);
+const wchar_t *SyntaxLangName(LangId lang);
+
+/* Applies syntax colors to the RichEdit control. The caller must set the
+   modified flag back if it needs to preserve it. */
+void SyntaxHighlight(HWND hEdit, LangId lang);
+
+#endif
