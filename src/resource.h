@@ -81,6 +81,18 @@
 #define ID_LANG_LUA         40213
 #define ID_LANG_INI         40214
 #define ID_LANG_BASH        40215
+#define ID_LANG_PHP         40216
+#define ID_LANG_RUBY        40217
+#define ID_LANG_SQL         40218
+#define ID_LANG_POWERSHELL  40219
+#define ID_LANG_YAML        40220
+#define ID_LANG_CSS         40221
+#define ID_LANG_MARKDOWN    40222
+#define ID_LANG_R           40223
+#define ID_LANG_SWIFT       40224
+#define ID_LANG_KOTLIN      40225
+#define ID_LANG_PERL        40226
+#define ID_LANG_MAKEFILE    40227
 
 /* Recent files */
 #define ID_RECENT_FIRST     40100

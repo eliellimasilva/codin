@@ -19,6 +19,18 @@ typedef enum {
     LANG_LUA,
     LANG_INI,
     LANG_BASH,
+    LANG_PHP,
+    LANG_RUBY,
+    LANG_SQL,
+    LANG_POWERSHELL,
+    LANG_YAML,
+    LANG_CSS,
+    LANG_MARKDOWN,
+    LANG_R,
+    LANG_SWIFT,
+    LANG_KOTLIN,
+    LANG_PERL,
+    LANG_MAKEFILE,
     LANG_COUNT
 } LangId;
 

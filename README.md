@@ -10,7 +10,7 @@ Inspired by the classic DCode: a single `.exe`, no install, with a native Window
 - Tabs at the top of the editor: several files open at once, each with its own undo history, selection and state.
   Click a tab to switch, the x to close, the + to open a new tab. Use Ctrl+W, Ctrl+Tab and Ctrl+Shift+Tab.
   A tab shows a `*` when the file has unsaved changes.
-- Syntax highlighting for C, C++, C#, Java, D, JavaScript/TypeScript, Go, Rust, Python, JSON, XML/HTML, Lua, INI/TOML and Shell.
+- Syntax highlighting for C, C++, C#, Java, D, JavaScript/TypeScript, Go, Rust, Python, JSON, XML/HTML, Lua, INI/TOML, Bash, PHP, Ruby, SQL, PowerShell, YAML, CSS, Markdown, R, Swift, Kotlin, Perl and Makefile.
 - Per-tab syntax choice under View > Syntax: pick the language (or Auto by extension) before saving the file.
   The current language shows in the status bar.
 - Line numbers with the current line highlighted.

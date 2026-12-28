@@ -140,6 +140,81 @@ static const wchar_t * const kwBash[] = {
     L"shift", L"source", L"alias", L"unset", L"set", L"eval", L"exec", L"trap"
 };
 
+static const wchar_t * const kwPhp[] = {
+    L"abstract", L"and", L"array", L"as", L"break", L"callable", L"case", L"catch", L"class",
+    L"clone", L"const", L"continue", L"declare", L"default", L"do", L"echo", L"else", L"elseif",
+    L"empty", L"enddeclare", L"endfor", L"endforeach", L"endif", L"endswitch", L"endwhile",
+    L"extends", L"final", L"finally", L"fn", L"for", L"foreach", L"function", L"global", L"goto",
+    L"if", L"implements", L"include", L"include_once", L"instanceof", L"insteadof", L"interface",
+    L"isset", L"list", L"match", L"namespace", L"new", L"or", L"print", L"private", L"protected",
+    L"public", L"readonly", L"require", L"require_once", L"return", L"static", L"switch", L"throw",
+    L"trait", L"try", L"unset", L"use", L"var", L"while", L"xor", L"yield", L"true", L"false", L"null"
+};
+
+static const wchar_t * const kwRuby[] = {
+    L"alias", L"and", L"begin", L"break", L"case", L"class", L"def", L"defined?", L"do", L"else",
+    L"elsif", L"end", L"ensure", L"false", L"for", L"if", L"in", L"module", L"next", L"nil",
+    L"not", L"or", L"redo", L"rescue", L"retry", L"return", L"self", L"super", L"then", L"true",
+    L"undef", L"unless", L"until", L"when", L"while", L"yield"
+};
+
+static const wchar_t * const kwSql[] = {
+    L"select", L"from", L"where", L"insert", L"into", L"values", L"update", L"set", L"delete",
+    L"create", L"table", L"drop", L"alter", L"index", L"view", L"join", L"inner", L"left",
+    L"right", L"full", L"outer", L"on", L"group", L"by", L"order", L"having", L"limit", L"offset",
+    L"union", L"all", L"distinct", L"as", L"and", L"or", L"not", L"null", L"is", L"in", L"between",
+    L"like", L"exists", L"case", L"when", L"then", L"else", L"end", L"primary", L"key", L"foreign",
+    L"references", L"constraint", L"default", L"auto_increment", L"count", L"sum", L"avg", L"min",
+    L"max", L"cast", L"coalesce", L"with", L"recursive", L"transaction", L"commit", L"rollback"
+};
+
+static const wchar_t * const kwPowerShell[] = {
+    L"function", L"param", L"begin", L"process", L"end", L"if", L"elseif", L"else", L"switch",
+    L"foreach", L"for", L"while", L"do", L"until", L"break", L"continue", L"return", L"exit",
+    L"trap", L"throw", L"try", L"catch", L"finally", L"class", L"enum", L"filter", L"in",
+    L"true", L"false", L"null", L"$true", L"$false", L"$null"
+};
+
+static const wchar_t * const kwYaml[] = { L"true", L"false", L"null", L"yes", L"no", L"on", L"off" };
+
+static const wchar_t * const kwCss[] = { L"important" };
+
+static const wchar_t * const kwR[] = {
+    L"if", L"else", L"for", L"while", L"repeat", L"in", L"next", L"break", L"function", L"return",
+    L"TRUE", L"FALSE", L"NULL", L"NA", L"Inf", L"NaN"
+};
+
+static const wchar_t * const kwSwift[] = {
+    L"associatedtype", L"class", L"deinit", L"enum", L"extension", L"fileprivate", L"func",
+    L"import", L"init", L"inout", L"internal", L"let", L"open", L"operator", L"private", L"protocol",
+    L"public", L"static", L"struct", L"subscript", L"typealias", L"var", L"break", L"case", L"continue",
+    L"default", L"defer", L"do", L"else", L"fallthrough", L"for", L"guard", L"if", L"in", L"repeat",
+    L"return", L"switch", L"where", L"while", L"as", L"catch", L"false", L"is", L"nil", L"rethrows",
+    L"super", L"self", L"throw", L"throws", L"true", L"try", L"Any", L"Self"
+};
+
+static const wchar_t * const kwKotlin[] = {
+    L"as", L"break", L"class", L"continue", L"do", L"else", L"false", L"for", L"fun", L"if",
+    L"in", L"interface", L"is", L"null", L"object", L"package", L"return", L"super", L"this",
+    L"throw", L"true", L"try", L"typealias", L"typeof", L"val", L"var", L"when", L"while", L"by",
+    L"catch", L"constructor", L"delegate", L"dynamic", L"field", L"file", L"finally", L"get", L"import",
+    L"init", L"param", L"property", L"receiver", L"set", L"setparam", L"where", L"actual", L"abstract",
+    L"annotation", L"companion", L"const", L"crossinline", L"data", L"enum", L"expect", L"external",
+    L"final", L"infix", L"inline", L"inner", L"internal", L"lateinit", L"noinline", L"open", L"operator",
+    L"out", L"override", L"private", L"protected", L"public", L"reified", L"sealed", L"suspend",
+    L"tailrec", L"vararg"
+};
+
+static const wchar_t * const kwPerl[] = {
+    L"if", L"elsif", L"else", L"unless", L"while", L"until", L"for", L"foreach", L"do", L"my", L"our",
+    L"local", L"sub", L"return", L"last", L"next", L"redo", L"goto", L"package", L"use", L"require",
+    L"BEGIN", L"END", L"print", L"say", L"undef", L"defined", L"exists", L"true", L"false"
+};
+
+static const wchar_t * const kwMakefile[] = {
+    L"include", L"ifeq", L"ifneq", L"ifdef", L"ifndef", L"else", L"endif"
+};
+
 #define COUNT(a) ((int)(sizeof(a) / sizeof((a)[0])))
 
 typedef struct {
@@ -173,6 +248,18 @@ static const LangDef LANGDEFS[LANG_COUNT] = {
     [LANG_LUA]    = { kwLua, COUNT(kwLua), FALSE, FALSE, FALSE, TRUE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE },
     [LANG_INI]    = { NULL, 0, FALSE, FALSE, TRUE, FALSE, TRUE, FALSE, FALSE, FALSE, FALSE, FALSE },
     [LANG_BASH]   = { kwBash, COUNT(kwBash), FALSE, FALSE, TRUE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE },
+    [LANG_PHP]    = { kwPhp, COUNT(kwPhp), FALSE, TRUE, TRUE, FALSE, FALSE, TRUE, TRUE, FALSE, FALSE, FALSE },
+    [LANG_RUBY]   = { kwRuby, COUNT(kwRuby), FALSE, FALSE, TRUE, FALSE, FALSE, FALSE, FALSE, TRUE, FALSE, FALSE },
+    [LANG_SQL]    = { kwSql, COUNT(kwSql), TRUE, FALSE, FALSE, TRUE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE },
+    [LANG_POWERSHELL] = { kwPowerShell, COUNT(kwPowerShell), TRUE, FALSE, TRUE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE },
+    [LANG_YAML]   = { kwYaml, COUNT(kwYaml), FALSE, FALSE, TRUE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE },
+    [LANG_CSS]    = { kwCss, COUNT(kwCss), FALSE, FALSE, FALSE, FALSE, FALSE, TRUE, FALSE, FALSE, FALSE, FALSE },
+    [LANG_MARKDOWN] = { NULL, 0, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE },
+    [LANG_R]      = { kwR, COUNT(kwR), FALSE, FALSE, TRUE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE },
+    [LANG_SWIFT]  = { kwSwift, COUNT(kwSwift), FALSE, TRUE, FALSE, FALSE, FALSE, TRUE, TRUE, FALSE, FALSE, FALSE },
+    [LANG_KOTLIN] = { kwKotlin, COUNT(kwKotlin), FALSE, TRUE, FALSE, FALSE, FALSE, TRUE, FALSE, FALSE, FALSE, FALSE },
+    [LANG_PERL]   = { kwPerl, COUNT(kwPerl), FALSE, FALSE, TRUE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE },
+    [LANG_MAKEFILE] = { kwMakefile, COUNT(kwMakefile), FALSE, FALSE, TRUE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE },
 };
 
 /* ------------------------------------------------------------------ */
@@ -338,6 +425,9 @@ static void ApplyRuns(HWND hEdit, const RunList *rl, LONG n)
 LangId SyntaxLangForPath(const wchar_t *path)
 {
     if (!path || !path[0]) return LANG_PLAIN;
+    const wchar_t *slash = wcsrchr(path, L'\\');
+    const wchar_t *base = slash ? slash + 1 : path;
+    if (_wcsicmp(base, L"Makefile") == 0 || _wcsicmp(base, L"makefile") == 0) return LANG_MAKEFILE;
     const wchar_t *dot = wcsrchr(path, L'.');
     if (!dot) return LANG_PLAIN;
     dot++;
@@ -357,6 +447,17 @@ LangId SyntaxLangForPath(const wchar_t *path)
         { L"lua", LANG_LUA },
         { L"ini", LANG_INI }, { L"cfg", LANG_INI }, { L"conf", LANG_INI }, { L"toml", LANG_INI },
         { L"sh", LANG_BASH }, { L"bash", LANG_BASH },
+        { L"php", LANG_PHP }, { L"phtml", LANG_PHP },
+        { L"rb", LANG_RUBY },
+        { L"sql", LANG_SQL },
+        { L"ps1", LANG_POWERSHELL }, { L"psm1", LANG_POWERSHELL },
+        { L"yaml", LANG_YAML }, { L"yml", LANG_YAML },
+        { L"css", LANG_CSS },
+        { L"md", LANG_MARKDOWN }, { L"markdown", LANG_MARKDOWN },
+        { L"r", LANG_R },
+        { L"swift", LANG_SWIFT },
+        { L"kt", LANG_KOTLIN }, { L"kts", LANG_KOTLIN },
+        { L"pl", LANG_PERL }, { L"pm", LANG_PERL },
     };
     for (int i = 0; i < COUNT(map); i++)
         if (_wcsicmp(dot, map[i].ext) == 0) return map[i].lang;
@@ -381,6 +482,18 @@ const wchar_t *SyntaxLangName(LangId lang)
         [LANG_LUA]    = L"Lua",
         [LANG_INI]    = L"INI",
         [LANG_BASH]   = L"Bash",
+        [LANG_PHP]    = L"PHP",
+        [LANG_RUBY]   = L"Ruby",
+        [LANG_SQL]    = L"SQL",
+        [LANG_POWERSHELL] = L"PowerShell",
+        [LANG_YAML]   = L"YAML",
+        [LANG_CSS]    = L"CSS",
+        [LANG_MARKDOWN] = L"Markdown",
+        [LANG_R]      = L"R",
+        [LANG_SWIFT]  = L"Swift",
+        [LANG_KOTLIN] = L"Kotlin",
+        [LANG_PERL]   = L"Perl",
+        [LANG_MAKEFILE] = L"Makefile",
     };
     if ((int)lang < 0 || lang >= LANG_COUNT) return L"Texto";
     return names[lang];

@@ -71,6 +71,18 @@ BEGIN
             MENUITEM "&Lua", ID_LANG_LUA
             MENUITEM "&INI", ID_LANG_INI
             MENUITEM "&Bash", ID_LANG_BASH
+            MENUITEM "P&HP", ID_LANG_PHP
+            MENUITEM "&Ruby", ID_LANG_RUBY
+            MENUITEM "&SQL", ID_LANG_SQL
+            MENUITEM "PowerS&hell", ID_LANG_POWERSHELL
+            MENUITEM "&YAML", ID_LANG_YAML
+            MENUITEM "&CSS", ID_LANG_CSS
+            MENUITEM "&Markdown", ID_LANG_MARKDOWN
+            MENUITEM "&R", ID_LANG_R
+            MENUITEM "S&wift", ID_LANG_SWIFT
+            MENUITEM "&Kotlin", ID_LANG_KOTLIN
+            MENUITEM "Pe&rl", ID_LANG_PERL
+            MENUITEM "&Makefile", ID_LANG_MAKEFILE
         END
         MENUITEM SEPARATOR
         MENUITEM "&Próxima aba\tCtrl+Tab", ID_VIEW_NEXT_TAB

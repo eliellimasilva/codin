@@ -944,7 +944,7 @@ static void UpdateMenuChecks(void)
     if (syn) {
         UINT checkId = (CUR.lang == LANG_AUTO) ? ID_LANG_AUTO
                                                : (UINT)(ID_LANG_PLAIN + (int)CUR.lang);
-        CheckMenuRadioItem(syn, ID_LANG_AUTO, ID_LANG_BASH, checkId, MF_BYCOMMAND);
+        CheckMenuRadioItem(syn, ID_LANG_AUTO, ID_LANG_MAKEFILE, checkId, MF_BYCOMMAND);
     }
 }
 
@@ -2021,7 +2021,7 @@ static void OnCommand(UINT id, HWND ctl, UINT code)
         return;
     }
 
-    if (id == ID_LANG_AUTO || (id >= ID_LANG_PLAIN && id <= ID_LANG_BASH)) {
+    if (id == ID_LANG_AUTO || (id >= ID_LANG_PLAIN && id <= ID_LANG_MAKEFILE)) {
         CUR.lang = (id == ID_LANG_AUTO) ? LANG_AUTO : (LangId)(id - ID_LANG_PLAIN);
         HighlightNow();
         UpdateMenuChecks();
