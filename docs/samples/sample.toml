@@ -1,0 +1,7 @@
+# TOML sample
+[package]
+name = "codin"
+version = "1.0"
+
+[dependencies]
+win32 = "0.1"
